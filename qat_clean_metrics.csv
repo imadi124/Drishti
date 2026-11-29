@@ -1,0 +1,9 @@
+Class,QAT Clean IoU,QAT Clean Dice,Precision,Recall
+building,0.3698,0.54,0.8893,0.3877
+land,0.7534,0.8594,0.789,0.9435
+road,0.3082,0.4711,0.3648,0.6651
+vegetation,0.5915,0.7433,0.7064,0.7843
+water,0.8823,0.9375,0.9111,0.9655
+unlabeled,0.0063,0.0126,0.2519,0.0064
+Mean (mIoU / Overall),0.4853,0.594,0.6521,0.6254
+5-Class Terrain mIoU,0.581,0.7103,0.7321,0.7492
