@@ -18,6 +18,10 @@ This project implements a **639-layer deep InceptionResNetV2-UNet** convolutiona
 
 ---
 
+https://github.com/user-attachments/assets/833d857b-fb2a-40eb-924a-546809fefb05
+
+---
+
 ## Key Highlights & Engineering Contributions
 
 - **Deep Architecture:** U-Net encoder-decoder featuring an `InceptionResNetV2` feature extraction backbone with custom zero-padding spatial alignments (**639 base layers**, **36.79M parameters**; **640 QAT-wrapped layers**, **36.89M parameters**).
